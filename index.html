@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f3ead2" />
+  <title>Arq — Book a session</title>
+  <meta name="description" content="Book an Arq session. Pick a time that works and step into a focused, one-to-one session." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Calendly widget stylesheet (official) -->
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── Top bar ───────────────────────────────────────────── -->
+  <header class="topbar">
+    <div class="wrap topbar__row">
+      <a class="brand" href="#top">
+        <span class="brand__dot"></span>
+        Arq
+      </a>
+      <div class="topbar__meta">
+        <span class="mono hide-sm">Session&nbsp;booking</span>
+        <span class="status">
+          <span class="status__pulse"></span>
+          <span class="mono">Booking&nbsp;open</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ── Hero ────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__eyebrow rise">
+          <span class="mono">Enter&nbsp;Arq&nbsp;·&nbsp;One&nbsp;to&nbsp;one</span>
+        </div>
+        <h1 class="rise rise-2">Book your<br /><em>Arq&nbsp;session</em>.</h1>
+        <p class="hero__sub rise rise-2">
+          A focused conversation, on your schedule. Choose a time below and
+          we&rsquo;ll hold the space — no back-and-forth, no forms to chase.
+        </p>
+        <div class="hero__meta rise rise-3">
+          <span class="chip mono">Format&nbsp;<b>1&nbsp;:&nbsp;1</b></span>
+          <span class="chip mono">Where&nbsp;<b>Video&nbsp;call</b></span>
+          <span class="chip mono">Confirm&nbsp;<b>Instant</b></span>
+          <span class="chip mono">Powered&nbsp;by&nbsp;<b>Calendly</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Booking / Calendly ──────────────────────────────── -->
+    <section class="booking" id="book">
+      <div class="wrap">
+        <div class="booking__head">
+          <h2>Pick a time</h2>
+          <span class="mono">Times shown in your local timezone</span>
+        </div>
+
+        <div class="card rise">
+          <div class="card__bar" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="spacer"></span>
+            <span class="mono">calendly.com/enterarq/arq-session</span>
+          </div>
+          <!-- Official Calendly inline embed.
+               data-url carries brand colors Calendly supports:
+               background_color / text_color / primary_color (hex, no #). -->
+          <div
+            class="calendly-inline-widget"
+            data-url="https://calendly.com/enterarq/arq-session?hide_gdpr_banner=1&background_color=ffffff&text_color=101010&primary_color=101010"
+            data-resize="true"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── What to expect ──────────────────────────────────── -->
+    <section class="wrap">
+      <div class="steps">
+        <div class="step">
+          <span class="step__n">01 / Choose</span>
+          <h3>Find a time</h3>
+          <p>Browse open slots in your own timezone and pick the one that fits.</p>
+        </div>
+        <div class="step">
+          <span class="step__n">02 / Confirm</span>
+          <h3>Get it on the calendar</h3>
+          <p>Booking is instant — a confirmation and calendar invite land in your inbox.</p>
+        </div>
+        <div class="step">
+          <span class="step__n">03 / Meet</span>
+          <h3>Join the session</h3>
+          <p>Tap the video link at your time. That&rsquo;s it — we&rsquo;ll take it from there.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Footer ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__row">
+        <div>
+          <div class="footer__brand">Arq</div>
+          <p class="footer__note">A quieter way to book time together — designed to get out of your way.</p>
+        </div>
+        <nav class="footer__links mono">
+          <a href="#book">Book a session</a>
+          <a href="https://calendly.com/enterarq/arq-session">Open in Calendly</a>
+        </nav>
+      </div>
+      <div class="footer__legal mono">
+        <span>© 2026 Arq</span>
+        <span>Scheduling by Calendly</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Calendly widget script (official, async) -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</body>
+</html>
